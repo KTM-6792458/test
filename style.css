@@ -1,0 +1,46 @@
+p{
+    color:red;
+}
+h1{
+    text-align: center;
+    color:blue;
+}
+img{
+    width:100px;
+    height: auto;
+}
+div.profile-card{
+    background-color: rgb(83, 184, 74);
+    border-radius: 10px;
+    padding: 15px;
+}
+span.highlight{
+    color:green;
+}
+div.header {
+    background-color: #333;
+    color: white;
+    padding: 40px;
+    text-align: center;
+}
+
+div.project {
+    border: 2px solid #ddd;
+    border-radius: 8px;
+    padding: 20px;
+    margin: 15px 0;
+    background-color: #f9f9f9;
+}
+
+div.project h2 {
+    color: #333;
+    font-size: 24px;
+}
+div.featured {
+    background-color: #e89d9d;
+    border: 2px solid #e57777;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+}
+body {
+    font-family: Roboto, sans-serif;
+}
